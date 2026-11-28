@@ -7,10 +7,10 @@ I'm a Sotfware Engineering Student passionate about programming and eager to lea
 </p>
 
 #### 👨‍💻 About me:
-- 💡 I like to explore new technologies and develop software solutions and quick hacks.
-- 🗣️ I speak Spanish, but I can understand and speak English too.
-- 🎓 I'm currently studying Software Engineering at the Peruvian University of Applied Sciences (UPC).
-- 🌱 I'm on track for learning more about Cloud Architecture, Web & Backend Development, and Computer Networks.
+- 💡 I like to explore new technologies and build software solutions.
+- 🗣️ I speak Spanish, and I can understand and speak English too.
+- 🎓 I'm studying Software Engineering at the Peruvian University of Applied Sciences (UPC).
+- 🌱 I'm focused on learning more about Cloud Architecture, Web & Backend Development, and Computer Networks.
 
 #### 🎧 My Music:
 [![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/22dwiqiuakohkdf4yi3tx6ugi)
@@ -18,7 +18,7 @@ I'm a Sotfware Engineering Student passionate about programming and eager to lea
 #### 🧰 Languages and Tools:  
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,cs,java,py,html,css,ts,js,vue,angular,figma,git,github,vscode,visualstudio,windows,linux,md" />
+    <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,py,ts,js,nodejs,mysql,mongodb,html,css,vue,angular,cpp,git,github,docker,vscode,figma,windows,linux,md" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@ I'm a Sotfware Engineering Student passionate about programming and eager to lea
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/joelfmr/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joelfmr/)
 [![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/xJoelFMRx)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](http://joelfmr637@gmail.com/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joelfmr637@gmail.com)
 
 ---
 <p align="center">
